@@ -1,0 +1,7 @@
+// Layer 1 (anchor): the Intel graphics binary running outside the system directories.
+// Adapted from NVISO's published query: added the SysWOW64 exclusion, a time window and the projection.
+DeviceProcessEvents
+| where Timestamp > ago(30d)
+| where FileName =~ "igfxSDK.exe"
+| where FolderPath !startswith @"C:\Windows\System32\" and FolderPath !startswith @"C:\Windows\SysWOW64\"
+| project Timestamp, DeviceName, AccountName, FolderPath, InitiatingProcessFileName, InitiatingProcessCommandLine

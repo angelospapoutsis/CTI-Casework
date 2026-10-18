@@ -1,0 +1,6 @@
+// Layer 1 (anchor): a graphics component has no reason to call out to the internet.
+// Adapted from NVISO's published query: added the projection.
+DeviceNetworkEvents
+| where Timestamp > ago(30d)
+| where InitiatingProcessFileName =~ "igfxSDK.exe"
+| project Timestamp, DeviceName, RemoteUrl, RemoteIP, RemotePort, InitiatingProcessFolderPath

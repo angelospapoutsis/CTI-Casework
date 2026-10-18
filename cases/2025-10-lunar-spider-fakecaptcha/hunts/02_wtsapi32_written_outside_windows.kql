@@ -1,0 +1,9 @@
+// Layer 1 (anchor): a system DLL name written outside the system directories is the side-loading setup.
+// Adapted from NVISO's published queries, which also check image loads and the revoked certificate:
+// run theirs alongside this one. WinSxS is excluded because Windows servicing writes copies there.
+DeviceFileEvents
+| where Timestamp > ago(30d)
+| where ActionType == "FileCreated" and FileName =~ "wtsapi32.dll"
+| where FolderPath !startswith @"C:\Windows\System32\" and FolderPath !startswith @"C:\Windows\SysWOW64\"
+    and FolderPath !startswith @"C:\Windows\WinSxS\"
+| project Timestamp, DeviceName, FolderPath, SHA256, InitiatingProcessFileName, InitiatingProcessCommandLine
