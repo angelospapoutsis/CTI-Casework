@@ -1,14 +1,30 @@
 # CTI casework
 
-Case studies, hunting queries and small tools I build from public threat reporting, by
-[Angelos Papoutsis](https://github.com/angelospapoutsis). Each case takes public reporting, maps it to
-MITRE ATT&CK, turns it into hunts, and says what I would actually do with it.
+How I work threat intelligence problems, in the open: general playbooks, a short framework primer, case
+studies built from public reporting, hunting queries and small tools. By
+[Angelos Papoutsis](https://github.com/angelospapoutsis).
+
+## Playbooks
+
+How a case moves through the intelligence lifecycle, and what each team gets out of it.
+
+| Playbook | What it covers |
+|---|---|
+| [Phishing](playbooks/phishing.md) | From one reported email to a closed case: triage, scope, identity checks, who gets what |
+| [Malware](playbooks/malware.md) | From an alert or a sample to detections and a decision: safe triage, sandboxing, hunting, who gets what |
+| [Intelligence requirements](playbooks/intelligence-requirements.md) | Building requirements with a client or stakeholders, with example PIRs and maturity assessments |
+
+## Notes
+
+| Note | What it covers |
+|---|---|
+| [Threat actor types and frameworks](notes/frameworks-and-actors.md) | Actor types, intelligence levels, Cyber Kill Chain, MITRE ATT&CK, Diamond Model, Pyramid of Pain, and one alert worked through all of them |
 
 ## Cases
 
 | Case | What is in it |
 |---|---|
-| [Lunar Spider's FakeCaptcha chain](cases/2025-10-lunar-spider-fakecaptcha/) (NVISO, October 2025) | ATT&CK mapping, five Defender KQL hunts, a first-day action plan, a 10-minute SOC briefing, and my LLM pipeline's mapping compared with NVISO's published ATT&CK table |
+| [ClickFix-style FakeCaptcha delivering Latrodectus](cases/2025-10-clickfix-fakecaptcha-latrodectus/) (Lunar Spider, 2025) | ATT&CK mapping, five Microsoft Defender KQL hunts, a first-day action plan, a 10-minute SOC briefing, and an LLM pipeline's mapping compared with the source report's |
 
 ## Tools
 
@@ -28,5 +44,5 @@ handling, never real indicators. Real indicators stay in the original reporting,
 
 ## Licence
 
-Code under the MIT licence. The analyses credit their sources; the underlying research and indicators
+Code under the MIT licence. The case studies credit their sources; the underlying research and indicators
 belong to the organisations that published them.

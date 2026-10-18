@@ -5,7 +5,7 @@ title: "ClickFix and FakeCaptcha: a 10-minute SOC briefing"
 ---
 
 # ClickFix and FakeCaptcha
-### A 10-minute SOC briefing, built on NVISO's Lunar Spider reporting (October 2025)
+### A 10-minute SOC briefing, built on public reporting on Lunar Spider (NVISO Labs, October 2025)
 
 The user runs the malware for the attacker. No exploit, no attachment.
 
@@ -32,7 +32,7 @@ download warnings never see a file.
    registers the binary in a **Run key**.
 4. The binary side-loads the DLL: **Latrodectus V2**, which calls home over HTTPS and enumerates the domain.
 
-Earlier reporting has Lunar Spider handing its access to ransomware operators. NVISO sees it in Europe,
+Earlier reporting has Lunar Spider handing its access to ransomware operators. Reporting places it in Europe,
 mainly Germany, mostly against the financial sector.
 
 ---
@@ -59,8 +59,8 @@ the discovery burst are behaviour, and survive that swap. Domains and hashes are
 - **The paste chain alone:** read the command line. cmd started from the Run dialog, fetching with curl
   into PowerShell and ending in a silent MSI install, is this pattern until shown otherwise.
 - **Discovery burst alone:** check it against admin accounts and management servers first.
-- **Nothing found:** say which telemetry you looked at and for how long. NVISO's reporting also stops at
-  Latrodectus execution.
+- **Nothing found:** say which telemetry you looked at and for how long. The source report also has no
+  telemetry after Latrodectus executes.
 
 ---
 
@@ -82,9 +82,9 @@ the discovery burst are behaviour, and survive that swap. Domains and hashes are
 
 ## What to do this week
 
-- Run the hunts in [`hunts/`](hunts/) and NVISO's own queries.
+- Run the hunts in [`hunts/`](hunts/) and the source report's own queries.
 - Tell users: **no legitimate CAPTCHA ever asks you to press Win+R.**
 - Consider restricting the Run dialog for users who do not need it, and alerting on cmd.exe or
   PowerShell started by explorer.exe that fetches a URL.
-- Read NVISO's post for the indicators and the URLScan hunting queries (they need URLScan Pro):
+- Read the source report for the indicators and the URLScan hunting queries (they need URLScan Pro):
   <https://blog.nviso.eu/2025/10/01/lunar-spider-expands-their-web-via-fakecaptcha/>

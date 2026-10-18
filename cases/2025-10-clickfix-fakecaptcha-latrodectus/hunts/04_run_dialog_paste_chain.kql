@@ -1,7 +1,7 @@
-// Layer 2 (behaviour): the pasted Run-dialog command, seen in process telemetry. Not in NVISO's post.
-// NVISO's chain: explorer.exe -> cmd.exe /c curl <url> | powershell -> powershell.exe -> msiexec.exe (silent)
+// Layer 2 (behaviour): the pasted Run-dialog command, seen in process telemetry. Not in the source report.
+// The reported chain: explorer.exe -> cmd.exe /c curl <url> | powershell -> powershell.exe -> msiexec.exe (silent)
 // Part 1 catches the paste itself, part 2 the silent install it leads to. This is a second view next to
-// NVISO's RunMRU registry query: for this chain, one still fires if the other's data source is missing.
+// the source report's RunMRU registry query: for this chain, one still fires if the other's data source is missing.
 // False positives: administrators pasting install one-liners. Review with the user and the URL fetched.
 // The two parts are not joined: a part 2 row with no part 1 row on the same host and minute is lower
 // suspicion (a batch-wrapped software deployment also runs cmd -> PowerShell -> silent msiexec).

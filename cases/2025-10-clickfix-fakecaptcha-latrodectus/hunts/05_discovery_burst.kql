@@ -1,4 +1,4 @@
-// Layer 3 (discovery): several enumeration tools on one host within ten minutes. Not in NVISO's post.
+// Layer 3 (discovery): several enumeration tools on one host within ten minutes. Not in the source report.
 // Each command is harmless alone; together they match the enumeration in Latrodectus's configuration.
 // net.exe starts net1.exe, so the two count as one tool.
 // Tune before alerting: exclude admin accounts, management servers and inventory scripts, then review

@@ -40,5 +40,5 @@ python tools/attack_audit.py --catalogue enterprise-attack.json --bundle bundle.
 ```
 
 What it cannot do: tell you that a valid ID with a real quote is the wrong technique. In the
-[Lunar Spider case](../cases/2025-10-lunar-spider-fakecaptcha/), run in `--mappings` mode on the cited
+[ClickFix to Latrodectus case](../cases/2025-10-clickfix-fakecaptcha-latrodectus/), run in `--mappings` mode on the cited
 sentences, it rated two wrong mappings High. That check still needs an analyst.
