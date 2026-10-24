@@ -24,7 +24,7 @@ How a case moves through the intelligence lifecycle, and what each team gets out
 
 | Case | What is in it |
 |---|---|
-| [ClickFix-style FakeCaptcha delivering Latrodectus](cases/2025-10-clickfix-fakecaptcha-latrodectus/) (Lunar Spider, 2025) | ATT&CK mapping, five Microsoft Defender KQL hunts, a first-day action plan, a 10-minute SOC briefing, and an LLM pipeline's mapping compared with the source report's |
+| [ClickFix-style FakeCaptcha delivering Latrodectus](cases/2025-10-clickfix-fakecaptcha-latrodectus/) (Lunar Spider, 2025) | ATT&CK mapping, two Microsoft Defender KQL hunts that add to the source report's, a first-day action plan, a 10-minute SOC briefing, and an LLM pipeline's mapping compared with the source report's |
 
 ## Tools
 

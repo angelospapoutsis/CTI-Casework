@@ -1,8 +1,9 @@
 # ClickFix-style FakeCaptcha delivering Latrodectus (Lunar Spider, 2025)
 
-A case study built from public reporting: the attack chain, its ATT&CK mapping, five Microsoft Defender
-hunts in [`hunts/`](hunts/), what I would do in the first day, and what happened when I gave the same
-chain to my LLM pipeline and compared its ATT&CK mapping with the source report's.
+A case study built from public reporting: the attack chain, its ATT&CK mapping, two Microsoft Defender
+hunts in [`hunts/`](hunts/) that add to the source report's own queries, what I would do in the first
+day, and what happened when I gave the same chain to my LLM pipeline and compared its ATT&CK mapping
+with the source report's.
 
 **Source report:** NVISO Labs (Efstratios Lontzetidis, Efthymios Kelesmitos, Christos Giampoulakis),
 *Lunar Spider Expands their Web via FakeCaptcha*, 1 October 2025,
