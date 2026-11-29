@@ -1,7 +1,7 @@
 # CTI casework
 
-How I work threat intelligence problems, in the open: general playbooks, a short framework primer, case
-studies built from public reporting, hunting queries and small tools. By
+How I work threat intelligence problems, in the open: general playbooks, a short framework primer, cases
+worked from public sources, and small tools. By
 [Angelos Papoutsis](https://github.com/angelospapoutsis).
 
 ## Playbooks
@@ -24,7 +24,7 @@ How a case moves through the intelligence lifecycle, and what each team gets out
 
 | Case | What is in it |
 |---|---|
-| [ClickFix-style FakeCaptcha delivering Latrodectus](cases/2025-10-clickfix-fakecaptcha-latrodectus/) (Lunar Spider, 2025) | ATT&CK mapping, two Microsoft Defender KQL hunts that add to the source report's, a first-day action plan, a 10-minute SOC briefing, and an LLM pipeline's mapping compared with the source report's |
+| [NotPetya, worked step by step](cases/2017-06-notpetya/) (June 2017) | The whole lifecycle on one well-known attack: the first-day questions, the sources, the text turned into a STIX bundle and checked in seven stages, an audited ATT&CK mapping, hunts in plain words, and who gets what |
 
 ## Tools
 

@@ -40,5 +40,6 @@ python tools/attack_audit.py --catalogue enterprise-attack.json --bundle bundle.
 ```
 
 What it cannot do: tell you that a valid ID with a real quote is the wrong technique. In the
-[ClickFix to Latrodectus case](../cases/2025-10-clickfix-fakecaptcha-latrodectus/), run in `--mappings` mode on the cited
-sentences, it rated two wrong mappings High. That check still needs an analyst.
+[NotPetya case](../cases/2017-06-notpetya/), run in `--mappings` mode on the cited sentences, it flagged two
+sub-techniques as not named in the evidence; I followed one flag and overruled the other, each with its
+reason. That call still needs an analyst.

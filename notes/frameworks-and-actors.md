@@ -33,18 +33,18 @@ its capability vertex is where the ATT&CK techniques go: one event, all three an
 
 ## One alert, all three
 
-*A SIEM alert fires for suspicious PowerShell, T1059.001.*
+*An EDR alert fires for WMI starting a process on another machine, T1047.*
 
-- **ATT&CK** gives the technique and its tactic (Execution), not the Kill Chain phase. PowerShell can be
-  exploitation, installation or command and control, so read the command line and the parent process
-  first.
-- **Kill Chain:** in the [ClickFix to Latrodectus case](../cases/2025-10-clickfix-fakecaptcha-latrodectus/),
-  PowerShell's parent is cmd.exe, started from the Run dialog with curl piped into PowerShell, and it
-  installs an MSI: exploitation of the user, moving into installation.
-- **Diamond Model:** victim = the user and the workstation; capability = the downloader, the MSI and the
-  loader; infrastructure = the compromised site and the payload domain; adversary last, as a candidate
-  with a stated confidence.
-- **Then pivot:** who else talked to that domain?
+- **ATT&CK** gives the technique and its tactic (Execution), not the Kill Chain phase. WMI is everyday
+  administration, so look at the account, the source machine and what was started before anything else.
+- **Kill Chain:** in the [NotPetya case](../cases/2017-06-notpetya/), WMI with stolen credentials is the
+  malware spreading inside the network, after installation and before the actions on objectives: the
+  stretch the Kill Chain has no phase for.
+- **Diamond Model:** victim = the target machine and whoever relies on it; capability = the malware, its
+  credential theft and its use of WMI and PsExec; infrastructure = the source machine inside our own
+  network, and upstream the software update channel that brought the malware in; adversary last, as a
+  candidate with a stated confidence.
+- **Then pivot:** which other machines did that account, or that source machine, reach in the same minutes?
 
 ## The intelligence lifecycle
 
