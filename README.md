@@ -24,7 +24,7 @@ How a case moves through the intelligence lifecycle, and what each team gets out
 
 | Case | What is in it |
 |---|---|
-| [NotPetya, worked step by step](cases/2017-06-notpetya/) (June 2017) | The whole lifecycle on one well-known attack: the first-day questions, the sources, the text turned into a STIX bundle and checked in seven stages, an audited ATT&CK mapping, hunts in plain words, and who gets what |
+| [NotPetya, worked step by step](cases/2017-06-notpetya/) (June 2017) | The whole lifecycle on one well-known attack: the first-day questions, the sources, a real run of the procedure that turns the text into a STIX bundle and checks it in seven stages, what its evaluators and its ATT&CK mapping got right and wrong, hunts in plain words, and who gets what |
 
 ## Tools
 

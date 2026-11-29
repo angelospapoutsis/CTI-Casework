@@ -40,6 +40,6 @@ python tools/attack_audit.py --catalogue enterprise-attack.json --bundle bundle.
 ```
 
 What it cannot do: tell you that a valid ID with a real quote is the wrong technique. In the
-[NotPetya case](../cases/2017-06-notpetya/), run in `--mappings` mode on the cited sentences, it flagged two
-sub-techniques as not named in the evidence; I followed one flag and overruled the other, each with its
-reason. That call still needs an analyst.
+[NotPetya case](../cases/2017-06-notpetya/), run in `--mappings` mode on the eleven techniques a model mapped,
+it flagged the three sub-techniques that went beyond their sentence, and rated High an exploit that spread
+the malware inside the network mapped as Exploit Public-Facing Application. That call still needs an analyst.
